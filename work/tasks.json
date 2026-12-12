@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Review PHP arrays",
+        "completed": true
+    },
+    {
+        "title": "Practise Git",
+        "completed": true
+    },
+    {
+        "title": "Adding 3rd command",
+        "completed": false
+    },
+    {
+        "title": "Read about JSON",
+        "completed": false
+    },
+    {
+        "title": "Practise PHP functions",
+        "completed": false
+    }
+]
